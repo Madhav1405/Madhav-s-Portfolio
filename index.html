@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Madhav</title>
+    <!-- Added Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <h1 class="logo">Madhav</h1>
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>Aspiring Software Engineer & Security Enthusiast</p>
+                <h1>Hi, I'm <span>Madhav</span> Pundir <br> From India</h1>
+            </div>
+        </div>
+    </div>
+
+    <!-- -------------about-------------- -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="1.png" alt="Madhav Pundir">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>I am a B.Tech Computer Science & Engineering student with a deep-rooted passion for building secure, scalable, and efficient digital solutions. My journey in tech is driven by a dual fascination: the logic of software development and the critical challenge of cybersecurity.</p>
+                    <br>
+                    <p>As an aspiring Software Engineer, I focus on creating clean, functional code while keeping a "security-first" mindset. Currently, I am honing my skills in Web Development and actively preparing for the CompTIA Security+ certification to deepen my understanding of digital risk management.</p>
+                    <br>
+                    <p>I am eager to contribute to a forward-thinking team where I can apply my Python and Web Dev skills to solve real-world problems. Whether it's building a robust backend or identifying vulnerabilities in a digital risk scanner, I am always ready to learn and grow.</p>
+
+                    <div class="tab-titles">
+                        <!-- Updated to pass the event object explicitly -->
+                        <p class="tab-links active-link" onclick="opentab(event, 'skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab(event, 'certifications')">Certifications</p>
+                        <p class="tab-links" onclick="opentab(event, 'education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Languages & Web Dev</span>
+                                <ul>
+                                    <li>Python & C</li>
+                                    <li>HTML5, CSS3 & JavaScript</li>
+                                    <li>Responsive Web Design</li>
+                                </ul>
+                            </li>
+                            <li><span>Cybersecurity</span>
+                                <ul>
+                                    <li>Penetration Testing</li>
+                                    <li>Web Security</li>
+                                    <li>Threat Hunting & SOC Operations</li>
+                                </ul>
+                            </li>
+                            <li><span>Other Skills</span>
+                                <ul>
+                                    <li>Scripting & Automation</li>
+                                    <li>Digital Literacy</li>
+                                    <li>Cyber Safety</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="certifications">
+                        <ul>
+                            <li><span>Certifications</span>
+                                <ul>
+                                    <li>Certified Junior Web Application Penetration Tester</li>
+                                    <li>What Is Generative AI?</li>
+                                </ul>
+                            </li>
+                            <li><span>Job Simulations</span>
+                                <ul>
+                                    <li>Deloitte Australia - Cyber Job Simulation</li>
+                                    <li>Commonwealth Bank - Introduction to Cybersecurity Job Simulation</li>
+                                    <li>Mastercard - Cybersecurity Job Simulation</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>August 2025 - August 2029</span><br>B.Tech, Computer Science<br>Roorkee College of Engineering</li>
+                            <li><span>April 2011 - March 2024</span><br>Delhi Public School (DPS)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ---------------services-------------- -->
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Development</h2>
+                    <p>Building secure, responsive, and fully deployed web applications from scratch using HTML5, CSS3, and JS.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <h2>Penetration Testing</h2>
+                    <p>Identifying vulnerabilities and applying a "security-first" mindset to digital risk management.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-terminal"></i>
+                    <h2>Software Engineering</h2>
+                    <p>Writing clean, functional code and building robust backends using Python and C.</p>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- -----------------portfolio------------- -->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <!-- Placeholder Image - Replace src with "logo.jpg" -->
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=600" alt="project image"> 
+                    <div class="layer">
+                        <h3>Cybersecurity Simulations</h3>
+                        <p>Completed intensive job simulations from Deloitte, Commonwealth Bank, and Mastercard.</p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <!-- Placeholder Image - Replace src with "logo.jpg" -->
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=600" alt="project image">
+                    <div class="layer">
+                        <h3>Digital Risk Scanner</h3>
+                        <p>A conceptual project focused on identifying vulnerabilities and applying network defense strategies.</p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <!-- Placeholder Image - Replace src with "logo.jpg" -->
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=600" alt="project image">
+                    <div class="layer">
+                        <h3>Secure Web Applications</h3>
+                        <p>Taking concepts from a blank script to a fully deployed web app with a security-first backend.</p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See More</a>
+        </div>
+    </div>
+
+    <!-- -----------------contact----------------- -->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><a href="mailto:madhavpundir9a@gmail.com?subject=Let's%20Connect!&body=Hi%20Madhav,%0A%0AI%20would%20like%20to%20connect%20with%20you!"><i class="fa-solid fa-envelope"></i> madhavpundir9a@gmail.com</a></p>
+                    <p><i class="fa-solid fa-phone"></i> 94126 27628</p>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/madhav.pundir/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://github.com/Madhav1405" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/madhav-pundir-660b56337/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                    <!-- Linked the resume PDF below -->
+                    <a href="Madhav 's  Professional Resume.pdf" download class="btn btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright © Madhav Pundir.</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
